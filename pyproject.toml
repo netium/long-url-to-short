@@ -1,0 +1,9 @@
+[project]
+name = "long-url-to-short"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "~=3.13.0"
+dependencies = [
+    "fastapi>=0.138.0",
+]
